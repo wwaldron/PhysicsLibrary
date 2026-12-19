@@ -1,0 +1,620 @@
+{
+  "standardStyleDefaults": "native",
+  "colorPreferences": {
+    "version": 1,
+    "palette": [],
+    "semantic": {},
+    "compass": {
+      "enabled": false,
+      "fills": {}
+    }
+  },
+  "internalHotkeys": {
+    "moveUp": {
+      "key": "ArrowUp",
+      "modifiers": []
+    },
+    "moveDown": {
+      "key": "ArrowDown",
+      "modifiers": []
+    },
+    "moveLeft": {
+      "key": "ArrowLeft",
+      "modifiers": []
+    },
+    "moveRight": {
+      "key": "ArrowRight",
+      "modifiers": []
+    },
+    "sectionUp": {
+      "key": "ArrowUp",
+      "modifiers": [
+        "alt"
+      ]
+    },
+    "sectionDown": {
+      "key": "ArrowDown",
+      "modifiers": [
+        "alt"
+      ]
+    },
+    "sectionLeft": {
+      "key": "ArrowLeft",
+      "modifiers": [
+        "alt"
+      ]
+    },
+    "sectionRight": {
+      "key": "ArrowRight",
+      "modifiers": [
+        "alt"
+      ]
+    },
+    "activate": {
+      "key": "Enter",
+      "modifiers": []
+    },
+    "focusSearch": {
+      "key": "F4",
+      "modifiers": []
+    },
+    "focusFind": {
+      "key": "f",
+      "modifiers": [
+        "mod"
+      ]
+    },
+    "addParent": {
+      "key": "ArrowUp",
+      "modifiers": [
+        "mod"
+      ]
+    },
+    "addChild": {
+      "key": "ArrowDown",
+      "modifiers": [
+        "mod"
+      ]
+    },
+    "addFriend": {
+      "key": "ArrowLeft",
+      "modifiers": [
+        "mod"
+      ]
+    },
+    "addChallenger": {
+      "key": "ArrowRight",
+      "modifiers": [
+        "mod"
+      ]
+    }
+  },
+  "actionPreferences": {
+    "version": 1,
+    "defaultBindingsVersion": 3,
+    "localBindings": {},
+    "publishedCommands": {},
+    "characterShortcutsEnabled": true,
+    "crossSectionAtBoundary": true
+  },
+  "compactView": false,
+  "compactingFactor": 2,
+  "horizontalCompactingFactor": 2,
+  "minLinkLength": 18,
+  "indexUpdateInterval": 60000,
+  "indexBeforeViewDesktop": true,
+  "indexBeforeViewTablet": false,
+  "indexBeforeViewMobile": false,
+  "indexingModeDesktop": "eager",
+  "indexingModeTablet": "on-demand",
+  "indexingModeMobile": "on-demand",
+  "indexingMode": "on-demand",
+  "urlIndexingMode": "background",
+  "indexingThrottle": "responsive",
+  "backgroundIndexingEffort": 10,
+  "hierarchy": {
+    "exclusions": [
+      "excalidraw-font",
+      "excalidraw-font-color",
+      "excalidraw-css",
+      "excalidraw-plugin",
+      "excalidraw-link-brackets",
+      "excalidraw-link-prefix",
+      "excalidraw-border-color",
+      "excalidraw-default-mode",
+      "excalidraw-export-dark",
+      "excalidraw-export-transparent",
+      "excalidraw-export-svgpadding",
+      "excalidraw-export-pngscale",
+      "excalidraw-url-prefix",
+      "excalidraw-linkbutton-opacity",
+      "excalidraw-onload-script",
+      "kanban-plugin"
+    ],
+    "parents": [
+      "parent/child",
+      "Parents/Children",
+      "up/down",
+      "u/d",
+      "North/South",
+      "origin",
+      "inception",
+      "source",
+      "parent domain"
+    ],
+    "children": [
+      "Children",
+      "child",
+      "down",
+      "d",
+      "South",
+      "leads to",
+      "contributes to",
+      "nurtures"
+    ],
+    "leftFriends": [
+      "Friends",
+      "friend",
+      "Jump",
+      "Jumps",
+      "j",
+      "similar",
+      "supports",
+      "alternatives",
+      "advantages",
+      "pros"
+    ],
+    "rightFriends": [
+      "challenger",
+      "opposes",
+      "disadvantages",
+      "missing",
+      "cons"
+    ],
+    "previous": [
+      "previous/next",
+      "Prev",
+      "West/East",
+      "w/e",
+      "Before/After"
+    ],
+    "next": [
+      "next",
+      "n",
+      "East",
+      "e",
+      "After"
+    ],
+    "hidden": [
+      "hidden"
+    ]
+  },
+  "ontologyPairingVersion": 1,
+  "ontologyDescriptions": {
+    "parent": "Broader topics, containing concepts, or parent notes that this note belongs to.",
+    "Parents": "Broader topics, containing concepts, or parent notes that this note belongs to.",
+    "up": "Broader topics, containing concepts, or parent notes that this note belongs to.",
+    "u": "Broader topics, containing concepts, or parent notes that this note belongs to.",
+    "North": "Broader topics, containing concepts, or parent notes that this note belongs to.",
+    "child": "Narrower topics, component ideas, or child notes contained within this note.",
+    "Children": "Narrower topics, component ideas, or child notes contained within this note.",
+    "down": "Narrower topics, component ideas, or child notes contained within this note.",
+    "d": "Narrower topics, component ideas, or child notes contained within this note.",
+    "South": "Narrower topics, component ideas, or child notes contained within this note.",
+    "origin": "The starting point or earlier idea from which this note developed.",
+    "inception": "Notes describing how this idea began or first took shape.",
+    "source": "Source material that this note draws on or uses as evidence.",
+    "parent domain": "The broader subject area or domain that contains this note.",
+    "leads to": "Outcomes, consequences, or next developments that follow from this note.",
+    "contributes to": "Ideas, goals, or results that this note helps bring about.",
+    "nurtures": "Ideas or projects that this note helps grow or develop.",
+    "friend": "Related notes that complement this note without a parent-child relationship.",
+    "Friends": "Related notes that complement this note without a parent-child relationship.",
+    "Jump": "Useful connections to explore from this note across topics or contexts.",
+    "Jumps": "Useful connections to explore from this note across topics or contexts.",
+    "j": "Useful connections to explore from this note across topics or contexts.",
+    "similar": "Notes with comparable ideas, patterns, or characteristics.",
+    "supports": "Ideas or claims that this note provides evidence or reasoning for.",
+    "alternatives": "Other approaches or options to consider alongside this note.",
+    "advantages": "Benefits or arguments in favor of this note or its subject.",
+    "pros": "Benefits or arguments in favor of this note or its subject.",
+    "challenger": "Notes that challenge this note with objections, counterexamples, or competing explanations.",
+    "opposes": "Ideas or positions that this note argues against or conflicts with.",
+    "disadvantages": "Drawbacks, costs, or arguments against this note or its subject.",
+    "cons": "Drawbacks, costs, or arguments against this note or its subject.",
+    "missing": "Gaps, unanswered questions, or absent pieces needed to complete this idea.",
+    "previous": "Notes that come before this note in a sequence, process, or timeline.",
+    "Prev": "Notes that come before this note in a sequence, process, or timeline.",
+    "West": "Notes that come before this note in a sequence, process, or timeline.",
+    "w": "Notes that come before this note in a sequence, process, or timeline.",
+    "Before": "Notes that come before this note in a sequence, process, or timeline.",
+    "next": "Notes that come after this note in a sequence, process, or timeline.",
+    "n": "Notes that come after this note in a sequence, process, or timeline.",
+    "East": "Notes that come after this note in a sequence, process, or timeline.",
+    "e": "Notes that come after this note in a sequence, process, or timeline.",
+    "After": "Notes that come after this note in a sequence, process, or timeline.",
+    "hidden": "Linked notes to keep out of the visible Plex while retaining their relationship.",
+    "excalidraw-font": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-font-color": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-css": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-plugin": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-link-brackets": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-link-prefix": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-border-color": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-default-mode": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-export-dark": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-export-transparent": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-export-svgpadding": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-export-pngscale": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-url-prefix": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-linkbutton-opacity": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "excalidraw-onload-script": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "kanban-plugin": "Plugin configuration metadata; links in this property do not create K-Plex relationships."
+  },
+  "inferAllLinksAsFriends": false,
+  "inverseInfer": false,
+  "datePropertyRelations": "parent",
+  "inverseArrowDirection": true,
+  "renderAlias": true,
+  "nameFields": "aliases",
+  "nodeTitleScript": "",
+  "excludeFilepaths": [],
+  "autoOpenCentralDocument": false,
+  "toggleEmbedTogglesAutoOpen": true,
+  "showInferredNodes": true,
+  "showAttachments": true,
+  "showDocumentAttachments": true,
+  "showImageAttachments": true,
+  "showMediaAttachments": true,
+  "showOtherAttachments": true,
+  "showURLNodes": true,
+  "showVirtualNodes": true,
+  "showFolderNodes": false,
+  "showTagNodes": false,
+  "showPageNodes": true,
+  "showNeighborCount": true,
+  "wrapNodeLabels": false,
+  "typographyProfiles": {},
+  "baseFontSize": 12.4,
+  "propertyFontSize": 12,
+  "showFullTagName": false,
+  "maxItemCount": 100,
+  "renderSiblings": false,
+  "showCrossLinks": false,
+  "siblingRelativeSize": 85,
+  "crossLinkOpacity": 85,
+  "applyPowerFilter": false,
+  "baseNodeStyle": {
+    "prefix": "",
+    "fillStyle": "solid",
+    "fontSize": 20,
+    "fontFamily": 3,
+    "maxLabelLength": 30,
+    "maxWidth": 286,
+    "roughness": 0,
+    "strokeShaprness": "round",
+    "strokeWidth": 1,
+    "strokeStyle": "solid",
+    "padding": 10,
+    "gateRadius": 5,
+    "gateOffset": 15,
+    "gateFillStyle": "solid"
+  },
+  "centralNodeStyle": {
+    "fontSize": 30,
+    "maxWidth": 370
+  },
+  "inferredNodeStyle": {},
+  "urlNodeStyle": {
+    "icon": "globe"
+  },
+  "virtualNodeStyle": {
+    "fillStyle": "hachure"
+  },
+  "siblingNodeStyle": {
+    "fontSize": 15
+  },
+  "attachmentNodeStyle": {
+    "icon": "paperclip"
+  },
+  "folderNodeStyle": {
+    "icon": "folder",
+    "strokeShaprness": "sharp"
+  },
+  "tagNodeStyle": {
+    "icon": "tag",
+    "strokeShaprness": "sharp"
+  },
+  "tagNodeStyles": {},
+  "tagStyleList": [],
+  "primaryTagField": "Note type",
+  "primaryTagFieldLowerCase": "note-type",
+  "displayAllStylePrefixes": true,
+  "baseLinkStyle": {
+    "strokeWidth": 1,
+    "strokeStyle": "solid",
+    "roughness": 0,
+    "startArrowHead": "none",
+    "endArrowHead": "none",
+    "showLabel": false,
+    "fontSize": 10,
+    "fontFamily": 3
+  },
+  "inferredLinkStyle": {
+    "strokeStyle": "dashed"
+  },
+  "folderLinkStyle": {},
+  "tagLinkStyle": {},
+  "hierarchyLinkStyles": {},
+  "navigationHistory": [],
+  "allowOntologySuggester": true,
+  "ontologySuggesterParentTrigger": "::p",
+  "ontologySuggesterChildTrigger": "::c",
+  "ontologySuggesterLeftFriendTrigger": "::f",
+  "ontologySuggesterRightFriendTrigger": "::r",
+  "ontologySuggesterPreviousTrigger": "::s",
+  "ontologySuggesterNextTrigger": "::n",
+  "ontologySuggesterTrigger": ":::",
+  "ontologySuggesterMidSentenceTrigger": "(",
+  "boldFields": false,
+  "allowAutozoom": false,
+  "trackpadNavigation": false,
+  "trackpadPinchSensitivity": 5,
+  "singleClickExternalNavigation": false,
+  "connectionSourceModifier": "none",
+  "allowAutofocuOnSearch": true,
+  "defaultAlwaysOnTop": false,
+  "embedCentralNode": false,
+  "excalidrawFitOnNodeOpen": true,
+  "centralNodeMarkdownMode": "source",
+  "centralNodeMarkdownZoomModes": {},
+  "centerEmbedWidth": 550,
+  "centerEmbedHeight": 700,
+  "showContentPane": false,
+  "followActiveFile": false,
+  "contentPaneWidth": 38,
+  "graphDepth": 1,
+  "groupRelations": false,
+  "connectorStyle": "bezier",
+  "nodeSortOrder": "name-asc",
+  "parentColumns": 2,
+  "childColumns": 5,
+  "friendMaxHeight": 350,
+  "siblingMaxHeight": 250,
+  "parentMaxHeight": 300,
+  "childMaxHeight": 400,
+  "noteTypeField": "Note type",
+  "noteTypeProperties": {},
+  "commonNodeProperties": [
+    {
+      "field": "aliases",
+      "visible": false,
+      "creationVisible": true
+    }
+  ],
+  "kplexInitialized": true,
+  "startInPopout": false,
+  "lastActivePath": "",
+  "pinnedNodes": [],
+  "periodicPinSettings": {
+    "day": {
+      "folder": "",
+      "format": "YYYY-MM-DD",
+      "useDailyNotes": true,
+      "weekStart": "iso"
+    },
+    "week": {
+      "folder": "",
+      "format": "GGGG-[W]WW",
+      "useDailyNotes": false,
+      "weekStart": "iso"
+    },
+    "month": {
+      "folder": "",
+      "format": "YYYY-MM",
+      "useDailyNotes": false,
+      "weekStart": "iso"
+    }
+  },
+  "showDailyCalendar": true,
+  "dailyNoteLinkFields": {
+    "previous": "",
+    "next": ""
+  },
+  "layoutProfiles": {
+    "desktop:leaf": {
+      "compactingFactor": 2,
+      "horizontalCompactingFactor": 2,
+      "parentColumns": 2,
+      "childColumns": 5
+    },
+    "desktop:popout": {
+      "compactingFactor": 2,
+      "horizontalCompactingFactor": 2,
+      "parentColumns": 2,
+      "childColumns": 5
+    },
+    "desktop:sidepanel": {
+      "compactingFactor": 2.65,
+      "horizontalCompactingFactor": 2.65,
+      "parentColumns": 1,
+      "childColumns": 2
+    },
+    "tablet:leaf": {
+      "compactingFactor": 2.25,
+      "horizontalCompactingFactor": 2.25,
+      "parentColumns": 2,
+      "childColumns": 4
+    },
+    "tablet:popout": {
+      "compactingFactor": 2.25,
+      "horizontalCompactingFactor": 2.25,
+      "parentColumns": 2,
+      "childColumns": 4
+    },
+    "tablet:sidepanel": {
+      "compactingFactor": 2.7,
+      "horizontalCompactingFactor": 2.7,
+      "parentColumns": 1,
+      "childColumns": 2
+    },
+    "mobile:leaf": {
+      "compactingFactor": 2.55,
+      "horizontalCompactingFactor": 2.55,
+      "parentColumns": 1,
+      "childColumns": 2
+    },
+    "mobile:popout": {
+      "compactingFactor": 2.55,
+      "horizontalCompactingFactor": 2.55,
+      "parentColumns": 1,
+      "childColumns": 2
+    },
+    "mobile:sidepanel": {
+      "compactingFactor": 2.85,
+      "horizontalCompactingFactor": 2.85,
+      "parentColumns": 1,
+      "childColumns": 2
+    }
+  },
+  "canvasViewSettings": {},
+  "mouseInteractionMode": "smart",
+  "hoverHighlightRequiresAlt": true,
+  "areaOutlineRequiresAlt": true,
+  "gateTooltipRequiresAlt": true,
+  "showCanvasHints": true,
+  "toolbarExpanded": false,
+  "sidecarOpen": false,
+  "sidecarPosition": "right",
+  "sidecarMarkdownMode": "source",
+  "sidecarCondensedBreakpoint": 560,
+  "sidecarLastFilePath": "",
+  "sidecarLastUrl": "",
+  "relationDefaultFields": {
+    "parent": "parent",
+    "child": "child",
+    "left": "friend",
+    "right": "challenger",
+    "previous": "previous",
+    "next": "next"
+  },
+  "genericRelationshipSelection": null,
+  "lateralCreationRoles": {
+    "left": "left",
+    "right": "right"
+  },
+  "documentSyncMode": "off",
+  "animationSpeed": 1,
+  "graphLenses": [],
+  "thumbnailProperty": "thumbnail",
+  "nodeImageProperty": "node-image",
+  "attachmentImageDisplay": "thumbnail-label",
+  "allowRemoteNodeImages": false,
+  "generateLocalVideoThumbnails": true,
+  "editNewNodeAfterCreate": false,
+  "newNodeAfterSaving": "return",
+  "periodicNoteAfterSaving": "sidecar",
+  "folderCreationTab": "note",
+  "linkAfterSaving": "return",
+  "newNodeDefaultType": "markdown",
+  "newNodeCreationTab": null,
+  "lastDrawingTemplatePath": null,
+  "markdownTemplateFolder": "",
+  "alsoWriteInverseOntology": false,
+  "startupIndexInfoBubbleSeen": false,
+  "deletePromptInitialized": false,
+  "confirmFileDelete": true,
+  "confirmFolderDelete": true,
+  "confirmCanvasFolderMove": true,
+  "removeOntologyLinksOnDelete": true,
+  "showRemainingReferencesOnDelete": true,
+  "appearanceThemes": {
+    "version": 2,
+    "migrationComplete": true,
+    "selectedId": "default",
+    "themes": [
+      {
+        "id": "default",
+        "name": "Default theme",
+        "appearance": {
+          "base": {
+            "baseNodeStyle": {
+              "prefix": "",
+              "fillStyle": "solid",
+              "fontSize": 20,
+              "fontFamily": 3,
+              "maxLabelLength": 30,
+              "maxWidth": 286,
+              "roughness": 0,
+              "strokeShaprness": "round",
+              "strokeWidth": 1,
+              "strokeStyle": "solid",
+              "padding": 10,
+              "gateRadius": 5,
+              "gateOffset": 15,
+              "gateFillStyle": "solid"
+            },
+            "centralNodeStyle": {
+              "fontSize": 30,
+              "maxWidth": 370
+            },
+            "inferredNodeStyle": {},
+            "virtualNodeStyle": {
+              "fillStyle": "hachure"
+            },
+            "siblingNodeStyle": {
+              "fontSize": 15
+            },
+            "urlNodeStyle": {
+              "icon": "globe"
+            },
+            "attachmentNodeStyle": {
+              "icon": "paperclip"
+            },
+            "folderNodeStyle": {
+              "icon": "folder",
+              "strokeShaprness": "sharp"
+            },
+            "tagNodeStyle": {
+              "icon": "tag",
+              "strokeShaprness": "sharp"
+            },
+            "baseLinkStyle": {
+              "strokeWidth": 1,
+              "strokeStyle": "solid",
+              "roughness": 0,
+              "startArrowHead": "none",
+              "endArrowHead": "none",
+              "showLabel": false,
+              "fontSize": 10,
+              "fontFamily": 3
+            },
+            "inferredLinkStyle": {
+              "strokeStyle": "dashed"
+            },
+            "folderLinkStyle": {},
+            "tagLinkStyle": {},
+            "standardStyleDefaults": "native"
+          },
+          "semantic": {
+            "tagNodeStyles": {},
+            "tagStyleList": [],
+            "hierarchyLinkStyles": {},
+            "colorPreferences": {
+              "version": 1,
+              "palette": [],
+              "semantic": {},
+              "compass": {
+                "enabled": false,
+                "fills": {}
+              }
+            },
+            "lensColors": {}
+          }
+        }
+      }
+    ],
+    "migrationNotice": false,
+    "nativeBaseMigration": 1
+  }
+}
