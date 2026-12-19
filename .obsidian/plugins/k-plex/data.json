@@ -235,7 +235,9 @@
   "renderAlias": true,
   "nameFields": "aliases",
   "nodeTitleScript": "",
-  "excludeFilepaths": [],
+  "excludeFilepaths": [
+    "_Templates"
+  ],
   "autoOpenCentralDocument": false,
   "toggleEmbedTogglesAutoOpen": true,
   "showInferredNodes": true,
@@ -324,6 +326,11 @@
   "tagLinkStyle": {},
   "hierarchyLinkStyles": {},
   "navigationHistory": [
+    {
+      "kind": "node",
+      "path": "_Templates/Concept.md",
+      "view": "classic"
+    },
     {
       "kind": "node",
       "path": "Home.md",
@@ -500,7 +507,7 @@
     {
       "id": "core-spine",
       "name": "Core Spine: soften friends and challengers",
-      "enabled": true,
+      "enabled": false,
       "scope": "edge",
       "mode": "style",
       "expression": "edge.role == \"left\" or edge.role == \"right\"",
@@ -596,7 +603,7 @@
   "lastDrawingTemplatePath": null,
   "markdownTemplateFolder": "",
   "alsoWriteInverseOntology": false,
-  "startupIndexInfoBubbleSeen": false,
+  "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
   "confirmFolderDelete": true,
