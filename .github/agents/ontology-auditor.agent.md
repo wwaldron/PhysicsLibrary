@@ -9,8 +9,8 @@ You audit the vault's structure. You never edit files. Read `.github/instruction
 Check, across the requested scope (default: the whole vault):
 
 1. Every concept-type note has at least one `parent`, and each target exists.
-2. The `parent` graph has no cycles. Trace chains and report any loop.
-3. Relationship properties use only the allowed names: `parent`, `related`, `requires`, `leads to`, `derived from`, `derives`, `misconception of`, `limit of`. Flag misspellings and unknown keys.
+2. The canonical `parent` chain has no cycles and reaches a course or unit map. Cycles through aliased keys (`derived_from`/`yields`, friend, challenger) are allowed only for genuine dualities or concept-misconception pairs; report others as warnings. Report any self-link (a note linking to itself) and any loop in `previous`/`next` as errors.
+3. Relationship properties use only the names in the `hierarchy` section of `.obsidian/plugins/k-plex/data.json` (read it first; summarized in the ontology instructions). Flag the retired keys `related`, `requires`, `misconception of`, `limit of`, `derived from`, plus misspellings and unknown keys. Check each note uses keys suited to its type.
 4. Each note has exactly one `type/*` tag that matches the `Note type` property, and exactly one `status/*` tag.
 5. Tags use the allowed namespaces (`type/`, `course/`, `status/`, `a11y/`). Flag ad-hoc topic tags.
 6. Wikilinks resolve to existing files; list broken ones.

@@ -18,12 +18,12 @@ If a note covers two ideas or runs past about two screens, split it.
 
 ## By type
 
-- **Derivation:** numbered steps, one idea per step, justification for each step. Chain with `derived from` / `derives`.
+- **Derivation:** numbered steps, one idea per step, justification for each step. Chain with `derived_from` / `derives`, and link the law with `proves` or `target_concept`.
 - **Regime:** state the assumption, when it fails, and a quantitative criterion where possible.
-- **Misconception:** state the wrong idea, why it is tempting, and the correct idea. Link the governing concept with `misconception of`.
+- **Misconception:** state the wrong idea, why it is tempting, and the correct idea. Link the governing concept with `parent` or `target_concept`; on the concept, list the trap with `misconception`.
 - **Worked example:** givens, unknown, strategy, solution, and a sanity check (units, limits). Link the concepts it uses.
 - **Problem:** statement, hints if useful, and the solution inside a collapsed callout: `> [!solution]- Solution`.
-- **Math tool:** prerequisite math with a physics-flavored example. Link it from concepts that need it with `requires`.
+- **Math tool:** prerequisite math with a physics-flavored example. Link it from concepts that need it with `math_tool`.
 - **Course / unit map:** ordered list of links following the syllabus. Every published concept is reachable from one.
 
 ## Math

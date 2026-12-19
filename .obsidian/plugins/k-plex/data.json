@@ -323,7 +323,13 @@
   "folderLinkStyle": {},
   "tagLinkStyle": {},
   "hierarchyLinkStyles": {},
-  "navigationHistory": [],
+  "navigationHistory": [
+    {
+      "kind": "node",
+      "path": "Home.md",
+      "view": "classic"
+    }
+  ],
   "allowOntologySuggester": true,
   "ontologySuggesterParentTrigger": "::p",
   "ontologySuggesterChildTrigger": "::c",
@@ -371,7 +377,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "",
+  "lastActivePath": "Home.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {
@@ -482,7 +488,99 @@
   },
   "documentSyncMode": "off",
   "animationSpeed": 1,
-  "graphLenses": [],
+  "graphLenses": [
+    {
+      "id": "hide-stubs",
+      "name": "Hide stubs",
+      "enabled": true,
+      "scope": "node",
+      "mode": "exclude",
+      "expression": "file.hasTag(\"status/stub\")"
+    },
+    {
+      "id": "core-spine",
+      "name": "Core Spine: soften friends and challengers",
+      "enabled": true,
+      "scope": "edge",
+      "mode": "style",
+      "expression": "edge.role == \"left\" or edge.role == \"right\"",
+      "style": {
+        "edge": {
+          "strokeWidth": 1,
+          "strokeStyle": "dotted"
+        }
+      }
+    },
+    {
+      "id": "radar-traps",
+      "name": "Trap Radar: emphasize challengers",
+      "enabled": false,
+      "scope": "edge",
+      "mode": "style",
+      "expression": "edge.role == \"right\"",
+      "style": {
+        "edge": {
+          "strokeWidth": 3,
+          "strokeStyle": "dashed",
+          "showLabel": true
+        }
+      }
+    },
+    {
+      "id": "radar-hide-sequence",
+      "name": "Trap Radar: hide previous and next",
+      "enabled": false,
+      "scope": "edge",
+      "mode": "exclude",
+      "expression": "edge.role == \"previous\" or edge.role == \"next\""
+    },
+    {
+      "id": "bridge-derivation-math",
+      "name": "Derivation Bridge: emphasize proofs and math tools",
+      "enabled": false,
+      "scope": "edge",
+      "mode": "style",
+      "expression": "edge.definition.equals(\"proves\") or edge.definition.equals(\"target_concept\") or edge.definition.equals(\"derived_from\") or edge.definition.equals(\"derives\") or edge.definition.equals(\"lemma\") or edge.definition.equals(\"math_tool\")",
+      "style": {
+        "edge": {
+          "strokeWidth": 3,
+          "strokeStyle": "solid",
+          "showLabel": true
+        }
+      }
+    },
+    {
+      "id": "bridge-hide-traps",
+      "name": "Derivation Bridge: hide challengers",
+      "enabled": false,
+      "scope": "edge",
+      "mode": "exclude",
+      "expression": "edge.role == \"right\""
+    },
+    {
+      "id": "dualities-limits",
+      "name": "Dualities and Limits: emphasize friends and fidelity links",
+      "enabled": false,
+      "scope": "edge",
+      "mode": "style",
+      "expression": "edge.role == \"left\" or edge.definition.equals(\"reduces_to\") or edge.definition.equals(\"higher_fidelity\") or edge.definition.equals(\"lower_fidelity\")",
+      "style": {
+        "edge": {
+          "strokeWidth": 3,
+          "strokeStyle": "solid",
+          "showLabel": true
+        }
+      }
+    },
+    {
+      "id": "dualities-hide-examples",
+      "name": "Dualities and Limits: hide worked examples",
+      "enabled": false,
+      "scope": "node",
+      "mode": "exclude",
+      "expression": "file.inFolder(\"05-WorkedExamples\")"
+    }
+  ],
   "thumbnailProperty": "thumbnail",
   "nodeImageProperty": "node-image",
   "attachmentImageDisplay": "thumbnail-label",
