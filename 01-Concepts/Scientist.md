@@ -9,11 +9,10 @@ warmup:
   - "[[Scientific Process]]"
 level: intro
 courses: []
-aliases:
-  - Scientists
+aliases: []
 title: Scientist
 created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:53
+modified: 2026-12-19T15:12:85
 ---
 
 # Scientist
@@ -23,5 +22,3 @@ Scientists are those who practice the art and *process* of discovering the natur
 ## Navigation
 
 - Parent: [[What is Science]]
-- Requires: [[Scientific Process]]
-- Home: [[Home]]

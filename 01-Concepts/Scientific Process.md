@@ -12,7 +12,7 @@ aliases:
   - Scientific Method
 title: The Scientific Process
 created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:43
+modified: 2026-12-19T15:12:12
 linter-yaml-title-alias: The Scientific Process
 ---
 
@@ -27,5 +27,3 @@ However, if you practice the scientific process long enough you'll find that it 
 ## Navigation
 
 - Parent: [[What is Science]]
-- Related: [[Scientist]]
-- Home: [[Home]]

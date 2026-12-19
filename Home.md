@@ -1,3 +1,9 @@
+---
+title: Home
+created: 2025-06-15T23:06
+modified: 2026-12-19T15:12
+---
+
 # Home
 
 ## Welcome

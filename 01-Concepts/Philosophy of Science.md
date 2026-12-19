@@ -9,7 +9,7 @@ level: intro
 courses: []
 aliases: []
 created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:00
+modified: 2026-12-19T15:12:60
 title: Philosophy of Science
 ---
 
@@ -29,4 +29,3 @@ This is the branch of study that seeks to distill [[What is Science|what science
 ## Navigation
 
 - Parent: [[What is Science]]
-- Home: [[Home]]

@@ -6,15 +6,19 @@ Note type: concept
 parent:
   - "[[Nature of Physics]]"
 warmup:
-  - "[[What is Science]]"
 level: intro
 courses: []
 aliases: []
+title: What is Physics
+created: 2025-06-17T23:06
+modified: 2026-12-19T15:12
+next:
+  - "[[What is Science]]"
 ---
 
 # What is Physics
 
-## Learning objective
+## Learning Objective
 
 Explain in your own words what physics studies.
 
@@ -25,6 +29,4 @@ This is a reasonable definition and there's no need to change it. However, I lik
 ## Navigation
 
 - Parent: [[Nature of Physics]]
-- Requires: [[What is Science]]
-- Next: [[What is Science]]
-- Home: [[Home]]
+- Next: (next:: [[What is Science]])

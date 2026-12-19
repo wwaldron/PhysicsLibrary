@@ -8,8 +8,14 @@ parent:
 courses: []
 aliases: []
 title: Nature of Physics
-created: Saturday, December 19th 2026, 3:17:00 pm
-modified: Saturday, December 19th 2026, 3:23:52 pm
+created: 2026-12-19T15:12:00
+child:
+  - "[[What is Physics]]"
+  - "[[What is Science]]"
+  - "[[Scientific Process]]"
+  - "[[Scientist]]"
+  - "[[Philosophy of Science]]"
+modified: 2026-12-19T15:12:30
 ---
 
 # Nature of Physics

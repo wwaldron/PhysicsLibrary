@@ -12,11 +12,14 @@ yields:
 level: intro
 courses: []
 aliases: []
+title: What is Science
+created: 2025-06-17T23:06:00
+modified: 2026-12-19T15:12:48
 ---
 
 # What is Science
 
-## Learning objective
+## Learning Objective
 
 Distinguish science as a body of knowledge from science as a process.
 

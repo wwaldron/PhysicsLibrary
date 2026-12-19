@@ -328,16 +328,6 @@
   "navigationHistory": [
     {
       "kind": "node",
-      "path": "00-Maps/Nature of Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "Home.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "_Templates/Concept.md",
       "view": "classic"
     },
@@ -383,6 +373,11 @@
     },
     {
       "kind": "node",
+      "path": "01-Concepts/What is Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "01-Concepts/Philosophy of Science.md",
       "view": "classic"
     },
@@ -394,6 +389,16 @@
     {
       "kind": "node",
       "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "Home.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/Nature of Physics.md",
       "view": "classic"
     },
     {
@@ -450,7 +455,13 @@
   "kplexInitialized": true,
   "startInPopout": false,
   "lastActivePath": "01-Concepts/What is Physics.md",
-  "pinnedNodes": [],
+  "pinnedNodes": [
+    {
+      "kind": "node",
+      "path": "Home.md",
+      "view": "classic"
+    }
+  ],
   "periodicPinSettings": {
     "day": {
       "folder": "",
