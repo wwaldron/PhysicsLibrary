@@ -520,7 +520,7 @@
   "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
   "markdownTemplateFolder": "",
-  "alsoWriteInverseOntology": false,
+  "alsoWriteInverseOntology": true,
   "startupIndexInfoBubbleSeen": false,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
