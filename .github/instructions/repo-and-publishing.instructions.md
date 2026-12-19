@@ -13,11 +13,28 @@ applyTo: ".github/**,.gitignore,.obsidian/**,_Templates/**"
 
 ## Templates (`_Templates/`)
 
-Templater templates exist (or should exist) for: concept, derivation, regime, misconception, example, problem, math-tool, course/unit, and Excalidraw figure. Each template:
+Templater templates live in `_Templates/`, one per content folder:
 
-- creates the standard front matter from the ontology instructions, including the single `type/*` tag and `status/draft`
-- includes the section skeleton for its type
-- contains no personal paths or secrets
+| Template | Creates in | `Note type` |
+|---|---|---|
+| `Map.md` | `00-Maps/` | `course` or `unit` (prompted) |
+| `Concept.md` | `01-Concepts/` | `concept` or `law` (prompted) |
+| `Derivation.md` | `02-Derivations/` | `derivation` |
+| `Regime.md` | `03-Models-Regimes/` | `regime` |
+| `Misconception.md` | `04-Misconceptions/` | `misconception` |
+| `Worked Example.md` | `05-WorkedExamples/` | `example` |
+| `Problem.md` | `06-Problems/` | `problem` |
+| `Math Tool.md` | `07-Math-Tools/` | `math-tool` |
+| `Reference.md` | `08-Reference/` | `reference` (equation sheet, constants, glossary, image credits) |
+
+The Excalidraw figure template is separate. Each template:
+
+- prompts for the title (when the note is still "Untitled"), level, courses, aliases, and the required relationship (`parent`, or `proves` for derivations). It also offers a menu of optional relationships and fills only the ones chosen, picking targets from existing notes (or typing a new placeholder name)
+- writes the standard front matter from the ontology instructions, including the single `type/*` tag and `status/draft`
+- includes the section skeleton for its type, with `TODO:` markers, and builds the plain-text Navigation section from the relationships chosen
+- moves the note to its folder (creating the folder if needed) and contains no personal paths or secrets
+
+The prompt code block at the top of each template is intentionally identical, with only the `cfg` object differing. Change the shared code in all nine together (Map and Reference are slight variants). The templates have not yet been run in Obsidian (pending pilot).
 
 When the schema changes, update the templates, the instruction files, and (once present) the CI validators together.
 

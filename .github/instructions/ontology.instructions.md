@@ -59,7 +59,7 @@ aliases: []
 ---
 ```
 
-- Exactly **one `type/*` tag per note**, matching the `Note type` property (K-Plex uses it for icon/label styling). Types: `concept`, `law`, `derivation`, `regime`, `misconception`, `example`, `problem`, `math-tool`, `course`, `unit`.
+- Exactly **one `type/*` tag per note**, matching the `Note type` property (K-Plex uses it for icon/label styling). Types: `concept`, `law`, `derivation`, `regime`, `misconception`, `example`, `problem`, `math-tool`, `reference`, `course`, `unit`.
 - Course tags: `course/up1`, `course/up2`, `course/em400` (extend as courses are added; keep the prefix).
 - Status tags: `status/stub`, `status/draft`, `status/published`. Only `status/published` notes are meant for the student export.
 - Accessibility triage tags: `a11y/needs-alt`, `a11y/needs-longdesc`, `a11y/needs-captions`.
