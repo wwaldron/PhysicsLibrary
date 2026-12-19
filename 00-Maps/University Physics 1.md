@@ -6,7 +6,8 @@ Note type: course
 parent: []
 similar: []
 previous: []
-next: []
+next:
+  - "[[University Physics 2]]"
 courses: []
 aliases:
   - PH 111
@@ -30,5 +31,5 @@ TODO: Write what students can do after working through this map.
 ## Navigation
 
 - Parent: [[List of Courses]]
-- Next: TODO
-- Similar: TODO
+- Next: [[University Physics 2]]
+%%- Similar: TODO%%

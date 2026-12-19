@@ -408,7 +408,12 @@
     },
     {
       "kind": "node",
-      "path": "00-Maps/University Physics 1.md",
+      "path": "_Templates/Map.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "Home.md",
       "view": "classic"
     },
     {
@@ -418,12 +423,12 @@
     },
     {
       "kind": "node",
-      "path": "_Templates/Map.md",
+      "path": "00-Maps/University Physics 2.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "Home.md",
+      "path": "00-Maps/University Physics 1.md",
       "view": "classic"
     }
   ],
@@ -474,7 +479,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "Home.md",
+  "lastActivePath": "00-Maps/University Physics 1.md",
   "pinnedNodes": [
     {
       "kind": "node",

@@ -11,6 +11,8 @@ aliases:
 title: List of Courses
 created: 2026-12-19T16:12
 modified: 2026-12-19T16:12
+child:
+  - "[[University Physics 1]]"
 ---
 
 # List of Courses
