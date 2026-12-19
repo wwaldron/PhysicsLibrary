@@ -129,35 +129,52 @@
       "excalidraw-url-prefix",
       "excalidraw-linkbutton-opacity",
       "excalidraw-onload-script",
-      "aliases"
+      "aliases",
+      "tags"
     ],
     "parents": [
       "parent/child",
       "up/down",
       "origin",
       "inception",
-      "source"
+      "source",
+      "derived_from",
+      "proves",
+      "target_concept"
     ],
     "children": [
       "child",
       "down",
-      "leads to"
+      "leads to",
+      "derives/derived_from",
+      "yields",
+      "lemma",
+      "approximation"
     ],
     "leftFriends": [
       "friend",
       "similar",
-      "supports"
+      "supports",
+      "math_tool"
     ],
     "rightFriends": [
       "challenger",
-      "opposes"
+      "opposes",
+      "misconception",
+      "counterexample",
+      "assumption"
     ],
     "previous": [
-      "previous",
-      "Before/After"
+      "previous/next",
+      "Before/After",
+      "warmup",
+      "lower_fidelity/higher_fidelity"
     ],
     "next": [
-      "After"
+      "After",
+      "next",
+      "reduces_to",
+      "higher_fidelity"
     ],
     "hidden": [
       "hidden"
@@ -196,7 +213,20 @@
     "excalidraw-export-pngscale": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
     "excalidraw-url-prefix": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
     "excalidraw-linkbutton-opacity": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
-    "excalidraw-onload-script": "Plugin configuration metadata; links in this property do not create K-Plex relationships."
+    "excalidraw-onload-script": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
+    "next": "Notes that come after this note in a sequence, process, or timeline.",
+    "tags": "The list of tags for this note.",
+    "derives": "The next step in a derivation",
+    "derived_from": "The previous step in a derivation.",
+    "math_tool": "A math tool necessary to understand this note.",
+    "yields": "Theorems that come from the current note.",
+    "misconception": "A common misunderstanding of the current concept or topic.",
+    "counterexample": "An idea that pushes back against the current note.",
+    "warmup": "A concept, problem, or idea that helps provide the framework for the current note.",
+    "proves": "For a derivation. Denotes a concept proved by this derivation or step.",
+    "target_concept": "The concept being targeted by the current derivation.",
+    "lemma": "An aside in a derivation.",
+    "assumption": "Hidden or explicit assumptions of a derivation or idea."
   },
   "inferAllLinksAsFriends": false,
   "inverseInfer": false,
