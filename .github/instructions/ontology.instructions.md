@@ -4,6 +4,8 @@ applyTo: "**/*.md"
 
 # K-Plex Ontology and Front Matter
 
+In these instructions, **K-Plex** means the software stored at https://github.com/zsviczian/KPlex.
+
 K-Plex reads relationships from YAML properties (and Dataview-style `key:: value` body fields). Source Markdown files are the source of truth.
 
 ## Relationship properties

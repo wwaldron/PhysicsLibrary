@@ -4,6 +4,8 @@ applyTo: ".github/**,.gitignore,.obsidian/**,_Templates/**"
 
 # Repository, Templates, CI, and Publishing
 
+In these instructions, **K-Plex** means the software stored at https://github.com/zsviczian/KPlex.
+
 ## Git and `.obsidian`
 
 - `.gitignore` ignores everything under `.obsidian/` except `app.json`, `core-plugins.json`, `community-plugins.json`, and `plugins/k-plex/data.json`. Do not widen that list without a reason.

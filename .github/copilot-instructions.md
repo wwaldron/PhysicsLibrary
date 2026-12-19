@@ -2,6 +2,8 @@
 
 This repository is an Obsidian vault that works as a class "Wikipedia" for undergraduate physics students (University Physics 1 and up). Dr. Will Waldron is the sole author. Students read it as a static site exported with the K-Plex plugin (faculty webpage), or by cloning this repo into Obsidian.
 
+When these instructions refer to **K-Plex**, they mean the software stored at https://github.com/zsviczian/KPlex.
+
 Detailed rules are in `.github/instructions/*.instructions.md`. Read the one matching the files you edit.
 
 ## Principles
