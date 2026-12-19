@@ -129,7 +129,8 @@
       "excalidraw-url-prefix",
       "excalidraw-linkbutton-opacity",
       "excalidraw-onload-script",
-      "kanban-plugin"
+      "kanban-plugin",
+      "aliases"
     ],
     "parents": [
       "parent/child",
@@ -161,7 +162,6 @@
       "similar",
       "supports",
       "alternatives",
-      "advantages",
       "pros"
     ],
     "rightFriends": [
@@ -216,7 +216,6 @@
     "similar": "Notes with comparable ideas, patterns, or characteristics.",
     "supports": "Ideas or claims that this note provides evidence or reasoning for.",
     "alternatives": "Other approaches or options to consider alongside this note.",
-    "advantages": "Benefits or arguments in favor of this note or its subject.",
     "pros": "Benefits or arguments in favor of this note or its subject.",
     "challenger": "Notes that challenge this note with objections, counterexamples, or competing explanations.",
     "opposes": "Ideas or positions that this note argues against or conflicts with.",
@@ -520,7 +519,7 @@
   "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
   "markdownTemplateFolder": "",
-  "alsoWriteInverseOntology": true,
+  "alsoWriteInverseOntology": false,
   "startupIndexInfoBubbleSeen": false,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
