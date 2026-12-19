@@ -129,60 +129,34 @@
       "excalidraw-url-prefix",
       "excalidraw-linkbutton-opacity",
       "excalidraw-onload-script",
-      "kanban-plugin",
       "aliases"
     ],
     "parents": [
       "parent/child",
-      "Parents/Children",
       "up/down",
-      "u/d",
-      "North/South",
       "origin",
       "inception",
-      "source",
-      "parent domain"
+      "source"
     ],
     "children": [
-      "Children",
       "child",
       "down",
-      "d",
-      "South",
-      "leads to",
-      "contributes to",
-      "nurtures"
+      "leads to"
     ],
     "leftFriends": [
-      "Friends",
       "friend",
-      "Jump",
-      "Jumps",
-      "j",
       "similar",
-      "supports",
-      "alternatives",
-      "pros"
+      "supports"
     ],
     "rightFriends": [
       "challenger",
-      "opposes",
-      "disadvantages",
-      "missing",
-      "cons"
+      "opposes"
     ],
     "previous": [
-      "previous/next",
-      "Prev",
-      "West/East",
-      "w/e",
+      "previous",
       "Before/After"
     ],
     "next": [
-      "next",
-      "n",
-      "East",
-      "e",
       "After"
     ],
     "hidden": [
@@ -192,45 +166,20 @@
   "ontologyPairingVersion": 1,
   "ontologyDescriptions": {
     "parent": "Broader topics, containing concepts, or parent notes that this note belongs to.",
-    "Parents": "Broader topics, containing concepts, or parent notes that this note belongs to.",
     "up": "Broader topics, containing concepts, or parent notes that this note belongs to.",
-    "u": "Broader topics, containing concepts, or parent notes that this note belongs to.",
-    "North": "Broader topics, containing concepts, or parent notes that this note belongs to.",
     "child": "Narrower topics, component ideas, or child notes contained within this note.",
-    "Children": "Narrower topics, component ideas, or child notes contained within this note.",
     "down": "Narrower topics, component ideas, or child notes contained within this note.",
-    "d": "Narrower topics, component ideas, or child notes contained within this note.",
-    "South": "Narrower topics, component ideas, or child notes contained within this note.",
     "origin": "The starting point or earlier idea from which this note developed.",
     "inception": "Notes describing how this idea began or first took shape.",
     "source": "Source material that this note draws on or uses as evidence.",
-    "parent domain": "The broader subject area or domain that contains this note.",
     "leads to": "Outcomes, consequences, or next developments that follow from this note.",
-    "contributes to": "Ideas, goals, or results that this note helps bring about.",
-    "nurtures": "Ideas or projects that this note helps grow or develop.",
     "friend": "Related notes that complement this note without a parent-child relationship.",
-    "Friends": "Related notes that complement this note without a parent-child relationship.",
-    "Jump": "Useful connections to explore from this note across topics or contexts.",
-    "Jumps": "Useful connections to explore from this note across topics or contexts.",
-    "j": "Useful connections to explore from this note across topics or contexts.",
     "similar": "Notes with comparable ideas, patterns, or characteristics.",
     "supports": "Ideas or claims that this note provides evidence or reasoning for.",
-    "alternatives": "Other approaches or options to consider alongside this note.",
-    "pros": "Benefits or arguments in favor of this note or its subject.",
     "challenger": "Notes that challenge this note with objections, counterexamples, or competing explanations.",
     "opposes": "Ideas or positions that this note argues against or conflicts with.",
-    "disadvantages": "Drawbacks, costs, or arguments against this note or its subject.",
-    "cons": "Drawbacks, costs, or arguments against this note or its subject.",
-    "missing": "Gaps, unanswered questions, or absent pieces needed to complete this idea.",
     "previous": "Notes that come before this note in a sequence, process, or timeline.",
-    "Prev": "Notes that come before this note in a sequence, process, or timeline.",
-    "West": "Notes that come before this note in a sequence, process, or timeline.",
-    "w": "Notes that come before this note in a sequence, process, or timeline.",
     "Before": "Notes that come before this note in a sequence, process, or timeline.",
-    "next": "Notes that come after this note in a sequence, process, or timeline.",
-    "n": "Notes that come after this note in a sequence, process, or timeline.",
-    "East": "Notes that come after this note in a sequence, process, or timeline.",
-    "e": "Notes that come after this note in a sequence, process, or timeline.",
     "After": "Notes that come after this note in a sequence, process, or timeline.",
     "hidden": "Linked notes to keep out of the visible Plex while retaining their relationship.",
     "excalidraw-font": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
@@ -247,8 +196,7 @@
     "excalidraw-export-pngscale": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
     "excalidraw-url-prefix": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
     "excalidraw-linkbutton-opacity": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
-    "excalidraw-onload-script": "Plugin configuration metadata; links in this property do not create K-Plex relationships.",
-    "kanban-plugin": "Plugin configuration metadata; links in this property do not create K-Plex relationships."
+    "excalidraw-onload-script": "Plugin configuration metadata; links in this property do not create K-Plex relationships."
   },
   "inferAllLinksAsFriends": false,
   "inverseInfer": false,
