@@ -34,4 +34,5 @@ However, if you practice the scientific process long enough you'll find that it 
 ## Navigation
 
 - Parent: [[Nature of Physics]]
+- Previous: [[What is Science|What is Science?]]
 - Next: [[Scientist]]

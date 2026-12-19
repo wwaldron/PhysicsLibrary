@@ -10,10 +10,11 @@ yields:
   - "[[Philosophy of Science]]"
 level: intro
 courses: []
-aliases: []
+aliases:
+  - What is Science?
 title: What is Science
 created: 2025-06-17T23:06
-modified: 2026-12-19T15:12
+modified: 2026-12-19T16:12
 next:
   - "[[Scientific Process|The Scientific Process]]"
 supports:
@@ -35,4 +36,5 @@ When most people talk about "science" they are generally referring to the body o
 ## Navigation
 
 - Parent: [[Nature of Physics]]
+- Previous: [[What is Physics|What is Physics?]]
 - Next: [[Scientific Process|The Scientific Process]]

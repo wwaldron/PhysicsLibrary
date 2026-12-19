@@ -383,6 +383,21 @@
     },
     {
       "kind": "node",
+      "path": "01-Concepts/Philosophy of Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientific Process.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "01-Concepts/What is Physics.md",
       "view": "classic"
     },
@@ -393,22 +408,7 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Scientific Process.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "00-Maps/Nature of Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "01-Concepts/Scientist.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "01-Concepts/Philosophy of Science.md",
       "view": "classic"
     }
   ],
@@ -459,7 +459,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "01-Concepts/Philosophy of Science.md",
+  "lastActivePath": "00-Maps/Nature of Physics.md",
   "pinnedNodes": [
     {
       "kind": "node",

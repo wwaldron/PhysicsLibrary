@@ -8,10 +8,11 @@ parent:
 warmup:
 level: intro
 courses: []
-aliases: []
+aliases:
+  - What is Physics?
 title: What is Physics
 created: 2025-06-17T23:06
-modified: 2026-12-19T15:12
+modified: 2026-12-19T16:12
 next:
   - "[[What is Science]]"
 ---

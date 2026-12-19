@@ -22,4 +22,5 @@ Scientists are those who practice the art and *process* of discovering the natur
 ## Navigation
 
 - Parent: [[Nature of Physics]]
+- Previous: [[Scientific Process|The Scientific Process]]
 - Next: [[Philosophy of Science]]
