@@ -333,21 +333,6 @@
     },
     {
       "kind": "node",
-      "path": "_Templates/Misconception.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "_Templates/Math Tool.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "_Templates/Map.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "_Templates/Derivation.md",
       "view": "classic"
     },
@@ -358,22 +343,7 @@
     },
     {
       "kind": "node",
-      "path": "_Templates/Reference.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "_Templates/Regime.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "_Templates/Worked Example.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "Home.md",
       "view": "classic"
     },
     {
@@ -398,17 +368,62 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/What is Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "01-Concepts/What is Science.md",
       "view": "classic"
     },
     {
       "kind": "node",
       "path": "00-Maps/Nature of Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/What is Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "Will Waldron.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Math Tool.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Misconception.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Reference.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Worked Example.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/University Physics 1.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/List of Courses.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Map.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "Home.md",
       "view": "classic"
     }
   ],
@@ -459,7 +474,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-Maps/Nature of Physics.md",
+  "lastActivePath": "Home.md",
   "pinnedNodes": [
     {
       "kind": "node",

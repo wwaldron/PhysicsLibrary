@@ -10,18 +10,17 @@ level: intro
 courses: []
 aliases:
   - What is Physics?
-title: What is Physics
+title: What is Physics?
 created: 2025-06-17T23:06
 modified: 2026-12-19T16:12
 next:
   - "[[What is Science]]"
+linter-yaml-title-alias: What is Physics?
+source:
+  - https://www.merriam-webster.com/dictionary/physics
 ---
 
-# What is Physics
-
-## Learning Objective
-
-Explain in your own words what physics studies.
+# What is Physics?
 
 The [Merriam-Webster Dictionary](https://www.merriam-webster.com/dictionary/physics) defines physics as "a [[What is Science|science]] that deals with matter and energy and their interactions."
 
