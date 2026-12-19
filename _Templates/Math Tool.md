@@ -70,8 +70,6 @@ tR += ["---", "tags:", `  - type/${type}`, ...courses.map(c => `  - course/${c.t
 -%>
 # <% title %>
 
-## What it lets you do
-
 <% text || "TODO: One sentence on the task this tool solves in physics." %>
 
 ## The tool

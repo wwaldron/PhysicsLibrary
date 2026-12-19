@@ -8,13 +8,12 @@ parent:
 level: intro
 courses: []
 aliases: []
+created: 2025-06-17T23:06:00
+modified: 2026-12-19T15:12:00
+title: Philosophy of Science
 ---
 
 # Philosophy of Science
-
-## Learning objective
-
-Name the field that studies what science is, and two ideas from it.
 
 This is the branch of study that seeks to distill [[What is Science|what science is]].
 
@@ -31,4 +30,3 @@ This is the branch of study that seeks to distill [[What is Science|what science
 
 - Parent: [[What is Science]]
 - Home: [[Home]]
-

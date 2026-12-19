@@ -69,8 +69,6 @@ tR += ["---", "tags:", `  - type/${type}`, ...courses.map(c => `  - course/${c.t
 -%>
 # <% title %>
 
-## The wrong idea
-
 > [!warning] Misconception
 > <% text || "TODO: State the misconception the way a student would say it." %>
 

@@ -7,23 +7,25 @@ parent:
   - "[[Home]]"
 courses: []
 aliases: []
+title: Nature of Physics
+created: Saturday, December 19th 2026, 3:17:00 pm
+modified: Saturday, December 19th 2026, 3:23:52 pm
 ---
 
 # Nature of Physics
 
-## Learning outcomes
+## Learning Outcomes
 
 Describe what physics is, how it relates to science as a whole, and how scientists work.
 
-## Contents in order
+## Contents in Order
 
 1. [[What is Physics]]
-2. [[What is Science]]
-3. [[Scientific Process]]
-4. [[Scientist]]
-5. [[Philosophy of Science]]
+1. [[What is Science]]
+1. [[Scientific Process]]
+1. [[Scientist]]
+1. [[Philosophy of Science]]
 
 ## Navigation
 
-- Parent: [[Home]]
-- Home: [[Home]]
+Return [[Home]]

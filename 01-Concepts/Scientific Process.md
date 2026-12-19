@@ -8,14 +8,15 @@ parent:
 level: intro
 courses: []
 aliases:
+  - The Scientific Process
   - Scientific Method
+title: The Scientific Process
+created: 2025-06-17T23:06:00
+modified: 2026-12-19T15:12:43
+linter-yaml-title-alias: The Scientific Process
 ---
 
-# Scientific Process
-
-## Learning objective
-
-Describe the textbook scientific method and why real practice is less linear.
+# The Scientific Process
 
 If you have ever been in a middle school lab, you have likely seen a poster of the [[What is Science|scientific]] method/process: a fixed list of steps from asking a question to reporting results.
 
@@ -28,4 +29,3 @@ However, if you practice the scientific process long enough you'll find that it 
 - Parent: [[What is Science]]
 - Related: [[Scientist]]
 - Home: [[Home]]
-

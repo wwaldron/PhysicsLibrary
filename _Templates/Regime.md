@@ -74,15 +74,15 @@ tR += ["---", "tags:", `  - type/${type}`, ...courses.map(c => `  - course/${c.t
 -%>
 # <% title %>
 
-## What this model assumes
+## Assumptions
 
 <% text || "TODO: State the idealization in one or two sentences." %>
 
-## Validity criterion
+## Validity Criterion
 
 TODO: A quantitative test where possible, for example $\text{quantity} \ll \text{scale}$, with every symbol defined and in SI units.
 
-## What you gain
+## Model Benefits
 
 TODO: The simplification this model buys (the equations that become tractable).
 

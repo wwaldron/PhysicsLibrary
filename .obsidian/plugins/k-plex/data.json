@@ -328,12 +328,77 @@
   "navigationHistory": [
     {
       "kind": "node",
-      "path": "_Templates/Concept.md",
+      "path": "00-Maps/Nature of Physics.md",
       "view": "classic"
     },
     {
       "kind": "node",
       "path": "Home.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Concept.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Misconception.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Math Tool.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Map.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Derivation.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Problem.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Reference.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Regime.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Worked Example.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Philosophy of Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientific Process.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/What is Physics.md",
       "view": "classic"
     }
   ],
@@ -384,7 +449,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "Home.md",
+  "lastActivePath": "01-Concepts/What is Physics.md",
   "pinnedNodes": [],
   "periodicPinSettings": {
     "day": {
@@ -601,7 +666,7 @@
   "newNodeDefaultType": "markdown",
   "newNodeCreationTab": null,
   "lastDrawingTemplatePath": null,
-  "markdownTemplateFolder": "",
+  "markdownTemplateFolder": "_Templates",
   "alsoWriteInverseOntology": false,
   "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,

@@ -2,5 +2,6 @@
   "propertiesInDocument": "hidden",
   "alwaysUpdateLinks": true,
   "promptDelete": false,
-  "showUnsupportedFiles": true
+  "showUnsupportedFiles": true,
+  "showInlineTitle": false
 }

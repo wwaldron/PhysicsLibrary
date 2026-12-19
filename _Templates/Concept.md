@@ -78,11 +78,8 @@ tR += ["---", "tags:", `  - type/${type}`, ...courses.map(c => `  - course/${c.t
 -%>
 # <% title %>
 
-## Learning objective
-
-<% text || "TODO: One sentence on what a student can do after reading this note." %>
-
-**Physical statement:** TODO: one sentence, with SI units or dimensions.
+> [!important] Physical Statement
+> TODO: one sentence, with SI units or dimensions.
 
 ## Core equation(s)
 
