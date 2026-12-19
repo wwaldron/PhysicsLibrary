@@ -373,12 +373,22 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/What is Science.md",
+      "path": "Home.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Philosophy of Science.md",
+      "path": "https://undsci.berkeley.edu/lessons/pdfs/how_science_works.pdf",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/What is Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/What is Science.md",
       "view": "classic"
     },
     {
@@ -388,22 +398,17 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Scientist.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "Home.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "00-Maps/Nature of Physics.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "01-Concepts/What is Physics.md",
+      "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Philosophy of Science.md",
       "view": "classic"
     }
   ],
@@ -454,7 +459,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "01-Concepts/What is Physics.md",
+  "lastActivePath": "01-Concepts/Philosophy of Science.md",
   "pinnedNodes": [
     {
       "kind": "node",

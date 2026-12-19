@@ -4,12 +4,11 @@ tags:
   - status/draft
 Note type: concept
 parent:
-  - "[[What is Science]]"
 level: intro
 courses: []
 aliases: []
-created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:60
+created: 2025-06-17T23:06
+modified: 2026-12-19T16:12
 title: Philosophy of Science
 ---
 
@@ -27,5 +26,3 @@ This is the branch of study that seeks to distill [[What is Science|what science
 	- [Thomas Kuhn's Book Introducing Paradigm Shifts](https://www.amazon.com/Structure-Scientific-Revolutions-50th-Anniversary-ebook/dp/B007USH7J2/ref=sr_1_1?crid=PK86RNQ4RLM&dib=eyJ2IjoiMSJ9.JqyNU4-_qWvsjxJlCslWk_6w_oaErwpbMkQQ-_dWFI99Wh50759TBc0yZn5ZkgoRy5bqYJOG9gZ4vsZCai-c6ef8RSxYS05_sYePJUd04rRxID4LhNeQz0oFXB-gP0wfOtB_GFPrtuINpXu0lYY9hObqK155f45fwjW0GwkIwzqwNdZg5Iw27bJ12d6ZmHPsshglelMciy0y-OS1Bt4E7jIyJgAIx0kGUfNW-4_42jg.KkfSC8yEkE8_saJZZUUPa_T_kf9MTKuEgDQgwUbamFc&dib_tag=se&keywords=thomas+kuhn+scientific+revolutions&qid=1750221088&s=books&sprefix=thomas+kuhn+scientific+revolutions%2Cstripbooks%2C93&sr=1-1)
 
 ## Navigation
-
-- Parent: [[What is Science]]

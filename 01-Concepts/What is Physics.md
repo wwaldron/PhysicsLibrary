@@ -29,4 +29,4 @@ This is a reasonable definition and there's no need to change it. However, I lik
 ## Navigation
 
 - Parent: [[Nature of Physics]]
-- Next: (next:: [[What is Science]])
+- Next: [[What is Science]]

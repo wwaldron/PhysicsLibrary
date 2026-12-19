@@ -6,15 +6,18 @@ Note type: concept
 parent:
   - "[[Nature of Physics]]"
 yields:
-  - "[[Scientific Process]]"
   - "[[Scientist]]"
   - "[[Philosophy of Science]]"
 level: intro
 courses: []
 aliases: []
 title: What is Science
-created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:48
+created: 2025-06-17T23:06
+modified: 2026-12-19T15:12
+next:
+  - "[[Scientific Process|The Scientific Process]]"
+supports:
+  - https://undsci.berkeley.edu/for-educators/prepare-and-plan/correcting-misconceptions/
 ---
 
 # What is Science
@@ -32,5 +35,4 @@ When most people talk about "science" they are generally referring to the body o
 ## Navigation
 
 - Parent: [[Nature of Physics]]
-- Leads to: [[Scientific Process]], [[Scientist]], [[Philosophy of Science]]
-- Home: [[Home]]
+- Next: [[Scientific Process|The Scientific Process]]

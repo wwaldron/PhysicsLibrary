@@ -4,15 +4,15 @@ tags:
   - status/draft
 Note type: concept
 parent:
-  - "[[What is Science]]"
 warmup:
-  - "[[Scientific Process]]"
 level: intro
 courses: []
 aliases: []
 title: Scientist
-created: 2025-06-17T23:06:00
-modified: 2026-12-19T15:12:85
+created: 2025-06-17T23:06
+modified: 2026-12-19T16:12
+next:
+  - "[[Philosophy of Science]]"
 ---
 
 # Scientist
@@ -21,4 +21,5 @@ Scientists are those who practice the art and *process* of discovering the natur
 
 ## Navigation
 
-- Parent: [[What is Science]]
+- Parent: [[Nature of Physics]]
+- Next: [[Philosophy of Science]]
