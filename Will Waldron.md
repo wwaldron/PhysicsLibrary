@@ -8,6 +8,7 @@ child:
 title: Will Waldron
 created: 2025-06-15T23:06
 modified: 2026-12-19T16:12
+Note type: reference
 ---
 
 # Will Waldron

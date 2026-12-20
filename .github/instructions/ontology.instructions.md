@@ -72,6 +72,22 @@ aliases: []
 
 Compass is the default student view. K-Plex's graph canvas is not enough for navigation by itself. Every note must also contain plain-text links in its body (see the accessibility instructions).
 
+The selected K-Plex theme, **Physics note types (light)**, uses nine light-mode color families and text prefixes. The styles read `Note type`, not the note's folder; untyped notes keep the default appearance.
+
+| Note type | Node prefix | Category |
+|---|---|---|
+| `course`, `unit` | Map | Maps |
+| `concept`, `law` | Concept | Concepts and laws |
+| `derivation` | Derivation | Derivations |
+| `regime` | Regime | Models and regimes |
+| `misconception` | Misconception | Misconceptions |
+| `example` | Example | Worked examples |
+| `problem` | Problem | Problems |
+| `math-tool` | Math tool | Math tools |
+| `reference` | Reference | Reference |
+
+Prefixes provide a non-color cue; check the graph in light mode and do not assume the fixed colors are suitable for dark mode. K-Plex export accessibility remains pending pilot.
+
 ## Graph lenses (pending pilot)
 
 Lenses live in `graphLenses` in `data.json` (tracked; edit deliberately). A lens has a scope (`node` or `edge`), a mode (`include`, `exclude`, `style`), and an expression. Useful fields: `file.hasTag("x")`, `file.inFolder("x")`, `edge.role` (`parent`, `child`, `left`, `right`, `previous`, `next`, `sibling`), and `edge.definition.equals("key")`. Prefer `edge.role` over listing aliases, so new aliases are covered automatically.

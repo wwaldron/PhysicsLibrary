@@ -304,8 +304,98 @@
     "icon": "tag",
     "strokeShaprness": "sharp"
   },
-  "tagNodeStyles": {},
-  "tagStyleList": [],
+  "tagNodeStyles": {
+    "#course": {
+      "prefix": "Map: ",
+      "backgroundColor": "#eef4fa",
+      "borderColor": "#4477aa",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#unit": {
+      "prefix": "Map: ",
+      "backgroundColor": "#eef4fa",
+      "borderColor": "#4477aa",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#concept": {
+      "prefix": "Concept: ",
+      "backgroundColor": "#eaf5f8",
+      "borderColor": "#005f87",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#law": {
+      "prefix": "Concept: ",
+      "backgroundColor": "#eaf5f8",
+      "borderColor": "#005f87",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#derivation": {
+      "prefix": "Derivation: ",
+      "backgroundColor": "#fff6e3",
+      "borderColor": "#855700",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#regime": {
+      "prefix": "Regime: ",
+      "backgroundColor": "#eaf7f1",
+      "borderColor": "#16735f",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#misconception": {
+      "prefix": "Misconception: ",
+      "backgroundColor": "#faeef5",
+      "borderColor": "#aa3377",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#example": {
+      "prefix": "Example: ",
+      "backgroundColor": "#fff1e9",
+      "borderColor": "#a33c00",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#problem": {
+      "prefix": "Problem: ",
+      "backgroundColor": "#f4effa",
+      "borderColor": "#7154a0",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#math-tool": {
+      "prefix": "Math tool: ",
+      "backgroundColor": "#f4f8e6",
+      "borderColor": "#637500",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    },
+    "#reference": {
+      "prefix": "Reference: ",
+      "backgroundColor": "#f0f3f5",
+      "borderColor": "#56616d",
+      "textColor": "#101820",
+      "strokeWidth": 2
+    }
+  },
+  "tagStyleList": [
+    "#course",
+    "#unit",
+    "#concept",
+    "#law",
+    "#derivation",
+    "#regime",
+    "#misconception",
+    "#example",
+    "#problem",
+    "#math-tool",
+    "#reference"
+  ],
   "primaryTagField": "Note type",
   "primaryTagFieldLowerCase": "note-type",
   "displayAllStylePrefixes": true,
@@ -358,11 +448,6 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Scientist.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "01-Concepts/Scientific Process.md",
       "view": "classic"
     },
@@ -373,17 +458,7 @@
     },
     {
       "kind": "node",
-      "path": "00-Maps/Nature of Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "01-Concepts/What is Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "Will Waldron.md",
       "view": "classic"
     },
     {
@@ -413,22 +488,37 @@
     },
     {
       "kind": "node",
+      "path": "00-Maps/University Physics 2.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/University Physics 1.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "Will Waldron.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/Nature of Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "Home.md",
       "view": "classic"
     },
     {
       "kind": "node",
       "path": "00-Maps/List of Courses.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "00-Maps/University Physics 2.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "00-Maps/University Physics 1.md",
       "view": "classic"
     }
   ],
@@ -479,7 +569,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-Maps/University Physics 1.md",
+  "lastActivePath": "00-Maps/List of Courses.md",
   "pinnedNodes": [
     {
       "kind": "node",
@@ -714,7 +804,7 @@
   "appearanceThemes": {
     "version": 2,
     "migrationComplete": true,
-    "selectedId": "default",
+    "selectedId": "physics-note-types",
     "themes": [
       {
         "id": "default",
@@ -782,6 +872,176 @@
           "semantic": {
             "tagNodeStyles": {},
             "tagStyleList": [],
+            "hierarchyLinkStyles": {},
+            "colorPreferences": {
+              "version": 1,
+              "palette": [],
+              "semantic": {},
+              "compass": {
+                "enabled": false,
+                "fills": {}
+              }
+            },
+            "lensColors": {}
+          }
+        }
+      },
+      {
+        "id": "physics-note-types",
+        "name": "Physics note types (light)",
+        "appearance": {
+          "base": {
+            "baseNodeStyle": {
+              "prefix": "",
+              "fillStyle": "solid",
+              "fontSize": 20,
+              "fontFamily": 3,
+              "maxLabelLength": 30,
+              "maxWidth": 286,
+              "roughness": 0,
+              "strokeShaprness": "round",
+              "strokeWidth": 1,
+              "strokeStyle": "solid",
+              "padding": 10,
+              "gateRadius": 5,
+              "gateOffset": 15,
+              "gateFillStyle": "solid"
+            },
+            "centralNodeStyle": {
+              "fontSize": 30,
+              "maxWidth": 370
+            },
+            "inferredNodeStyle": {},
+            "virtualNodeStyle": {
+              "fillStyle": "hachure"
+            },
+            "siblingNodeStyle": {
+              "fontSize": 15
+            },
+            "urlNodeStyle": {
+              "icon": "globe"
+            },
+            "attachmentNodeStyle": {
+              "icon": "paperclip"
+            },
+            "folderNodeStyle": {
+              "icon": "folder",
+              "strokeShaprness": "sharp"
+            },
+            "tagNodeStyle": {
+              "icon": "tag",
+              "strokeShaprness": "sharp"
+            },
+            "baseLinkStyle": {
+              "strokeWidth": 1,
+              "strokeStyle": "solid",
+              "roughness": 0,
+              "startArrowHead": "none",
+              "endArrowHead": "none",
+              "showLabel": false,
+              "fontSize": 10,
+              "fontFamily": 3
+            },
+            "inferredLinkStyle": {
+              "strokeStyle": "dashed"
+            },
+            "folderLinkStyle": {},
+            "tagLinkStyle": {},
+            "standardStyleDefaults": "native"
+          },
+          "semantic": {
+            "tagNodeStyles": {
+              "#course": {
+                "prefix": "Map: ",
+                "backgroundColor": "#eef4fa",
+                "borderColor": "#4477aa",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#unit": {
+                "prefix": "Map: ",
+                "backgroundColor": "#eef4fa",
+                "borderColor": "#4477aa",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#concept": {
+                "prefix": "Concept: ",
+                "backgroundColor": "#eaf5f8",
+                "borderColor": "#005f87",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#law": {
+                "prefix": "Concept: ",
+                "backgroundColor": "#eaf5f8",
+                "borderColor": "#005f87",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#derivation": {
+                "prefix": "Derivation: ",
+                "backgroundColor": "#fff6e3",
+                "borderColor": "#855700",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#regime": {
+                "prefix": "Regime: ",
+                "backgroundColor": "#eaf7f1",
+                "borderColor": "#16735f",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#misconception": {
+                "prefix": "Misconception: ",
+                "backgroundColor": "#faeef5",
+                "borderColor": "#aa3377",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#example": {
+                "prefix": "Example: ",
+                "backgroundColor": "#fff1e9",
+                "borderColor": "#a33c00",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#problem": {
+                "prefix": "Problem: ",
+                "backgroundColor": "#f4effa",
+                "borderColor": "#7154a0",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#math-tool": {
+                "prefix": "Math tool: ",
+                "backgroundColor": "#f4f8e6",
+                "borderColor": "#637500",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              },
+              "#reference": {
+                "prefix": "Reference: ",
+                "backgroundColor": "#f0f3f5",
+                "borderColor": "#56616d",
+                "textColor": "#101820",
+                "strokeWidth": 2
+              }
+            },
+            "tagStyleList": [
+              "#course",
+              "#unit",
+              "#concept",
+              "#law",
+              "#derivation",
+              "#regime",
+              "#misconception",
+              "#example",
+              "#problem",
+              "#math-tool",
+              "#reference"
+            ],
             "hierarchyLinkStyles": {},
             "colorPreferences": {
               "version": 1,

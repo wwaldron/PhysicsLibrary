@@ -1,10 +1,12 @@
 ---
 title: Home
 created: 2025-06-15T23:06
-modified: 2026-12-19T16:12
+modified: 2026-12-19T22:12
 yields:
   - "[[What is Physics|What is Physics?]]"
   - "[[Will Waldron]]"
+Note type:
+tags: []
 ---
 
 # Home

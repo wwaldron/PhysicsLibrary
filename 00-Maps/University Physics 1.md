@@ -15,7 +15,7 @@ aliases:
   - General Physics with Calculus 1
 title: University Physics 1
 created: 2026-12-19T16:12
-modified: 2026-12-19T16:12
+modified: 2026-12-19T22:12
 ---
 
 # University Physics 1
