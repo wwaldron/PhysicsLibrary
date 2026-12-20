@@ -1,7 +1,8 @@
 ---
 tags:
   - type/concept
-  - status/draft
+  - status/review
+  - concept
 Note type: concept
 parent:
 level: intro

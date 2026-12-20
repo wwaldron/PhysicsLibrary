@@ -233,7 +233,7 @@
   "datePropertyRelations": "parent",
   "inverseArrowDirection": true,
   "renderAlias": true,
-  "nameFields": "aliases",
+  "nameFields": "title,aliases",
   "nodeTitleScript": "",
   "excludeFilepaths": [
     "_Templates"
@@ -310,21 +310,24 @@
       "backgroundColor": "#eef4fa",
       "borderColor": "#4477aa",
       "textColor": "#101820",
-      "strokeWidth": 2
+      "strokeWidth": 2,
+      "icon": "lucide-map"
     },
     "#unit": {
       "prefix": "Map: ",
       "backgroundColor": "#eef4fa",
       "borderColor": "#4477aa",
       "textColor": "#101820",
-      "strokeWidth": 2
+      "strokeWidth": 2,
+      "icon": "lucide-book-open-text"
     },
     "#concept": {
       "prefix": "Concept: ",
       "backgroundColor": "#eaf5f8",
       "borderColor": "#005f87",
       "textColor": "#101820",
-      "strokeWidth": 2
+      "strokeWidth": 2,
+      "icon": "lucide-lightbulb"
     },
     "#law": {
       "prefix": "Concept: ",
@@ -443,26 +446,6 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Philosophy of Science.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "01-Concepts/Scientific Process.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "01-Concepts/What is Science.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "01-Concepts/What is Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "_Templates/Math Tool.md",
       "view": "classic"
     },
@@ -493,22 +476,37 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Scientist.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "00-Maps/University Physics 1.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "Will Waldron.md",
       "view": "classic"
     },
     {
       "kind": "node",
+      "path": "01-Concepts/What is Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientific Process.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Scientist.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Philosophy of Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "00-Maps/Nature of Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/What is Physics.md",
       "view": "classic"
     },
     {
@@ -519,6 +517,11 @@
     {
       "kind": "node",
       "path": "00-Maps/List of Courses.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/University Physics 1.md",
       "view": "classic"
     }
   ],
@@ -565,11 +568,17 @@
       "field": "aliases",
       "visible": false,
       "creationVisible": true
+    },
+    {
+      "field": "tags",
+      "visible": false,
+      "label": "tags",
+      "icon": "lucide-tag"
     }
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-Maps/List of Courses.md",
+  "lastActivePath": "00-Maps/University Physics 1.md",
   "pinnedNodes": [
     {
       "kind": "node",
@@ -956,21 +965,24 @@
                 "backgroundColor": "#eef4fa",
                 "borderColor": "#4477aa",
                 "textColor": "#101820",
-                "strokeWidth": 2
+                "strokeWidth": 2,
+                "icon": "lucide-map"
               },
               "#unit": {
                 "prefix": "Map: ",
                 "backgroundColor": "#eef4fa",
                 "borderColor": "#4477aa",
                 "textColor": "#101820",
-                "strokeWidth": 2
+                "strokeWidth": 2,
+                "icon": "lucide-book-open-text"
               },
               "#concept": {
                 "prefix": "Concept: ",
                 "backgroundColor": "#eaf5f8",
                 "borderColor": "#005f87",
                 "textColor": "#101820",
-                "strokeWidth": 2
+                "strokeWidth": 2,
+                "icon": "lucide-lightbulb"
               },
               "#law": {
                 "prefix": "Concept: ",

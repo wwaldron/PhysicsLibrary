@@ -45,17 +45,55 @@ const L = (k, a) => a.length ? `${k}:\n${a.map(n => `  - "[[${n}]]"`).join("\n")
 const lk = a => a.map(n => `[[${n}]]`).join(", ");
 const cap = k => k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " ");
 const nav = [...Object.entries(rel).filter(([, a]) => a.length).map(([k, a]) => `- ${cap(k)}: ${lk(a)}`), "- Home: [[Home]]"].join("\n");
-const bodies = {
-  "Equation sheet": "## Equations by topic\n\nTODO: One subsection per topic. Each equation in LaTeX, a link to its concept note, and conditions of validity.\n\n| Equation | Name | Concept note | Valid when |\n| --- | --- | --- | --- |\n| $x$ | TODO | TODO | TODO |\n",
-  "Constants": "## Constants\n\nUse SI values. State the source and the number of significant figures.\n\n| Symbol | Name | Value | SI unit |\n| --- | --- | --- | --- |\n| $c$ | Speed of light in vacuum | TODO | TODO |\n",
-  "Glossary": "## Terms\n\nWrite each definition in original words and link the concept note.\n\n**TODO term**\n: TODO definition. Link the concept note here.\n",
-  "Image credits": "## Credits\n\nPrefer original figures, so this list should stay short. Record every third-party asset with its source and license.\n\n| File | Source | License | Used in |\n| --- | --- | --- | --- |\n| TODO | TODO | TODO | TODO |\n",
-  "Other": "## Contents\n\nTODO.\n"
-};
-tR += ["---", "tags:", `  - type/${cfg.type}`, ...courses.map(c => `  - course/${c.toLowerCase().replace(/\s+/g, "-")}`), "  - status/draft",
+const frontmatter = ["---", "tags:", `  - type/${cfg.type}`, ...courses.map(c => `  - course/${c.toLowerCase().replace(/\s+/g, "-")}`), "  - status/draft",
   `Note type: ${cfg.type}`, ...Object.entries(rel).map(([k, a]) => L(k, a)),
   `courses: [${courses.join(", ")}]`, "aliases: []", "---"].join("\n") + "\n\n";
-tR += `# ${title}\n\n${bodies[kind]}\n## Navigation\n\n${nav}\n`;
+-%>
+<% frontmatter %>
+# <% title %>
+
+<%* if (kind === "Equation sheet") { %>
+## Equations by topic
+
+TODO: One subsection per topic. Each equation in LaTeX, a link to its concept note, and conditions of validity.
+
+| Equation | Name | Concept note | Valid when |
+| --- | --- | --- | --- |
+| $x$ | TODO | TODO | TODO |
+<%* } else if (kind === "Constants") { %>
+## Constants
+
+Use SI values. State the source and the number of significant figures.
+
+| Symbol | Name | Value | SI unit |
+| --- | --- | --- | --- |
+| $c$ | Speed of light in vacuum | TODO | TODO |
+<%* } else if (kind === "Glossary") { %>
+## Terms
+
+Write each definition in original words and link the concept note.
+
+**TODO term**
+: TODO definition. Link the concept note here.
+<%* } else if (kind === "Image credits") { %>
+## Credits
+
+Prefer original figures, so this list should stay short. Record every third-party asset with its source and license.
+
+| File | Source | License | Used in |
+| --- | --- | --- | --- |
+| TODO | TODO | TODO | TODO |
+<%* } else { %>
+## Contents
+
+TODO.
+<%* } %>
+
+## Navigation
+
+<% nav %>
+
+<%*
 if (!V.getAbstractFileByPath(cfg.folder)) await V.createFolder(cfg.folder);
 await tp.file.move(`${cfg.folder}/${title}`);
 -%>

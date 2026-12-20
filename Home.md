@@ -6,7 +6,8 @@ yields:
   - "[[What is Physics|What is Physics?]]"
   - "[[Will Waldron]]"
 Note type:
-tags: []
+tags:
+  - status/review
 ---
 
 # Home

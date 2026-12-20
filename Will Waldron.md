@@ -7,8 +7,10 @@ child:
   - https://ui.adsabs.harvard.edu/search/q=orcid%3A0000-0002-6009-0197&sort=date%20desc%2C%20bibcode%20desc&p_=0
 title: Will Waldron
 created: 2025-06-15T23:06
-modified: 2026-12-19T16:12
+modified: 2026-12-19T22:12
 Note type: reference
+tags:
+  - reference
 ---
 
 # Will Waldron

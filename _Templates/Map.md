@@ -16,7 +16,7 @@ title = clean(title);
 const type = await T.suggester(["course map", "unit hub"], cfg.types, true, "Map type");
 const section = type === "course" ? "Units" : "Contents";
 
-tR += ["---",
+const frontmatter = ["---",
   "tags:",
   `  - type/${type}`,
   "  - status/draft",
@@ -27,23 +27,23 @@ tR += ["---",
   "next: []",
   "courses: []",
   "aliases: []",
-  "---",
-  "",
-  `# ${title}`,
-  "",
-  `## ${section} in order`,
-  "",
-  "1. TODO: Add the first linked note.",
-  "",
-  "## Navigation",
-  "",
-  "- Parent: TODO",
-  "- Previous: TODO",
-  "- Next: TODO",
-  "- Similar: TODO",
-  ""
-].join("\n");
+"---"].join("\n") + "\n\n";
+-%>
+<% frontmatter %>
+# <% title %>
 
+## <% section %> in order
+
+1. TODO: Add the first linked note.
+
+## Navigation
+
+- Parent: TODO
+- Previous: TODO
+- Next: TODO
+- Similar: TODO
+
+<%*
 if (!V.getAbstractFileByPath(cfg.folder)) await V.createFolder(cfg.folder);
 await tp.file.move(`${cfg.folder}/${title}`);
 -%>

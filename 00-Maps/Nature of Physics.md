@@ -1,7 +1,8 @@
 ---
 tags:
   - type/unit
-  - status/draft
+  - status/review
+  - unit
 Note type: unit
 parent:
   - "[[Home]]"

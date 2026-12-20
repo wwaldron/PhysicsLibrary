@@ -2,6 +2,7 @@
 tags:
   - type/course
   - status/draft
+  - course
 Note type: course
 parent:
   - "[[Home]]"

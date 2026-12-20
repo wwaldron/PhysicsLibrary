@@ -1,14 +1,15 @@
 ---
 tags:
   - type/concept
-  - status/draft
+  - status/review
+  - concept
 Note type: concept
 parent:
 level: intro
 courses: []
 aliases: []
 created: 2025-06-17T23:06
-modified: 2026-12-19T16:12
+modified: 2026-12-19T22:12
 title: Philosophy of Science
 child:
   - https://www.amazon.com/Logic-Scientific-Discovery-Routledge-Classics/dp/0415278449/ref=tmm_pap_swatch_0?_encoding=UTF8&dib_tag=se&dib=eyJ2IjoiMSJ9.lQbXfIi5MiIZC6S5UBBszxw2_qVydIHmHJ9-4yz84X-56GxuFvqqEzBWDaaCrGsWe59rOYcMeeqbI7YaAm4f42UftA8tAt45Iy6_evm7L0r5qNe9AQDn1--CinTFFDQYXplVRKf4mZjRi0SZ-02c5sdHLAtggORgxAa69m61q9PqbsBChnEc2M2aaTeOIPRpuYB4yHJLgkRvlexAQi59ciIywPfivn0BYKVJtOZSQ84.bL-h32u_XKzxtZmQcvswcUc3ooDOuWko6aPIeXrE_mA&qid=1750220885&sr=1-2
