@@ -1,6 +1,5 @@
 ---
 tags:
-  - type/course
   - status/draft
   - course
 Note type: course
@@ -16,18 +15,19 @@ aliases:
   - General Physics with Calculus 1
 title: University Physics 1
 created: 2026-12-19T16:12
-modified: 2026-12-19T22:12
+modified: 2026-12-19T23:12
+child:
+  - "[[Forces - Unit]]"
 ---
 
 # University Physics 1
 
-## Learning Outcomes
-
-TODO: Write what students can do after working through this map.
+An introductory Physics course that primarily introduces students to the nature of motion.
 
 ## Units in Order
 
-1. TODO: Add the first linked note.
+1. [[Kinematics]]
+1. [[Forces - Unit|Forces]]
 
 ## Navigation
 

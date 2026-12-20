@@ -65,7 +65,7 @@ const L = (k, a) => a.length ? `${k}:\n${a.map(n => `  - "[[${n}]]"`).join("\n")
 const lk = (a, todo) => a && a.length ? a.map(n => `[[${n}]]`).join(", ") : todo;
 const cap = k => k.charAt(0).toUpperCase() + k.slice(1).replace(/_/g, " ");
 const nav = [...Object.entries(rel).filter(([, a]) => a.length).map(([k, a]) => `- ${cap(k)}: ${lk(a)}`), "- Home: [[Home]]"].join("\n");
-tR += ["---", "tags:", `  - type/${type}`, ...courses.map(c => `  - course/${c.toLowerCase().replace(/\s+/g, "-")}`), "  - status/draft",
+tR += ["---", "tags:", `  - ${type}`, ...courses.map(c => `  - course/${c.toLowerCase().replace(/\s+/g, "-")}`), "  - status/draft",
   `Note type: ${type}`, ...Object.entries(rel).map(([k, a]) => L(k, a)),
   ...(level ? [`level: ${level}`] : []), `courses: [${courses.join(", ")}]`, `aliases: [${aliases.map(a => JSON.stringify(a)).join(", ")}]`, "---"].join("\n") + "\n\n";
 -%>

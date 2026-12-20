@@ -18,7 +18,7 @@ const section = type === "course" ? "Units" : "Contents";
 
 const frontmatter = ["---",
   "tags:",
-  `  - type/${type}`,
+  `  - ${type}`,
   "  - status/draft",
   `Note type: ${type}`,
   "parent: []",

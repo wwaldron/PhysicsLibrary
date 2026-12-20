@@ -1,6 +1,5 @@
 ---
 tags:
-  - type/unit
   - status/review
   - unit
 Note type: unit

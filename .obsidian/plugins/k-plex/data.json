@@ -314,7 +314,7 @@
       "icon": "lucide-map"
     },
     "#unit": {
-      "prefix": "Map: ",
+      "prefix": "Unit: ",
       "backgroundColor": "#eef4fa",
       "borderColor": "#4477aa",
       "textColor": "#101820",
@@ -421,16 +421,6 @@
   "navigationHistory": [
     {
       "kind": "node",
-      "path": "_Templates/Concept.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "_Templates/Derivation.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "_Templates/Problem.md",
       "view": "classic"
     },
@@ -471,17 +461,32 @@
     },
     {
       "kind": "node",
-      "path": "00-Maps/University Physics 2.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "Will Waldron.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "01-Concepts/What is Science.md",
+      "path": "Home.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/Nature of Physics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Derivation.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Concept.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Philosophy of Science.md",
       "view": "classic"
     },
     {
@@ -496,22 +501,17 @@
     },
     {
       "kind": "node",
-      "path": "01-Concepts/Philosophy of Science.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "00-Maps/Nature of Physics.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "01-Concepts/What is Physics.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "Home.md",
+      "path": "01-Concepts/What is Science.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/University Physics 2.md",
       "view": "classic"
     },
     {
@@ -521,7 +521,17 @@
     },
     {
       "kind": "node",
+      "path": "00-Maps/Forces - Unit.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "00-Maps/University Physics 1.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/Kinematics.md",
       "view": "classic"
     }
   ],
@@ -578,7 +588,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-Maps/University Physics 1.md",
+  "lastActivePath": "00-Maps/Kinematics.md",
   "pinnedNodes": [
     {
       "kind": "node",
@@ -969,7 +979,7 @@
                 "icon": "lucide-map"
               },
               "#unit": {
-                "prefix": "Map: ",
+                "prefix": "Unit: ",
                 "backgroundColor": "#eef4fa",
                 "borderColor": "#4477aa",
                 "textColor": "#101820",

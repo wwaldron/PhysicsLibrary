@@ -1,6 +1,5 @@
 ---
 tags:
-  - type/concept
   - status/review
   - concept
 Note type: concept
