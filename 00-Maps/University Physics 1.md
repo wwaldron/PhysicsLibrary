@@ -13,6 +13,7 @@ aliases:
   - PH 111
   - "PH 111: General Physics with Calculus 1"
   - General Physics with Calculus 1
+  - UP1
 title: University Physics 1
 created: 2026-12-19T16:12
 modified: 2026-12-19T23:12

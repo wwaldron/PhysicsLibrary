@@ -14,6 +14,7 @@ aliases:
   - PH 112
   - "PH 112: General Physics with Calculus 2"
   - General Physics with Calculus 2
+  - UP2
 title: University Physics 2
 created: 2026-12-19T16:12
 modified: 2026-12-19T22:12

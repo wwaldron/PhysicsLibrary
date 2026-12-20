@@ -29,14 +29,13 @@ Templater templates live in `_Templates/`, one per content folder:
 | `Math Tool.md` | `07-Math-Tools/` | `math-tool` |
 | `Reference.md` | `08-Reference/` | `reference` (equation sheet, constants, glossary, image credits) |
 
-The Excalidraw figure template is separate. Each template:
+The Excalidraw figure template is separate. Except for `Concept.md`, the note templates prompt for the title (when the note is still "Untitled"), level, courses, aliases, and the required relationship (`parent`, or `proves` for derivations). They also offer a menu of optional relationships and fill only the ones chosen, picking targets from existing notes (or typing a new placeholder name).
 
-- prompts for the title (when the note is still "Untitled"), level, courses, aliases, and the required relationship (`parent`, or `proves` for derivations). It also offers a menu of optional relationships and fills only the ones chosen, picking targets from existing notes (or typing a new placeholder name)
-- writes the standard front matter from the ontology instructions, including the single `type/*` tag and `status/draft`
-- includes the section skeleton for its type, with `TODO:` markers, and builds the plain-text Navigation section from the relationships chosen
-- moves the note to its folder (creating the folder if needed) and contains no personal paths or secrets
+Each template includes a section skeleton with `TODO:` markers and a plain-text Navigation section, and moves the note to its folder (creating the folder if needed). Templates contain no personal paths or secrets.
 
-The prompt code block at the top of each template is intentionally identical, with only the `cfg` object differing. Change the shared code in all nine together (Map and Reference are slight variants). The templates have not yet been run in Obsidian (pending pilot).
+`Concept.md` is an exception: it prompts only for the title when needed and the note type. Its empty `parent` must be filled in manually, along with the corresponding Navigation link, before the note is published. Add other metadata, relationships, and figures manually as needed.
+
+The other templates share a prompt code block, with only the `cfg` object differing (Map and Reference are slight variants); keep shared changes in sync among them. The templates have not yet been run in Obsidian (pending pilot).
 
 When the schema changes, update the templates, the instruction files, and (once present) the CI validators together.
 

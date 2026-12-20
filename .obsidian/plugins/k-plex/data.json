@@ -466,22 +466,12 @@
     },
     {
       "kind": "node",
-      "path": "Home.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "00-Maps/Nature of Physics.md",
       "view": "classic"
     },
     {
       "kind": "node",
       "path": "_Templates/Derivation.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
-      "path": "_Templates/Concept.md",
       "view": "classic"
     },
     {
@@ -511,11 +501,6 @@
     },
     {
       "kind": "node",
-      "path": "00-Maps/University Physics 2.md",
-      "view": "classic"
-    },
-    {
-      "kind": "node",
       "path": "00-Maps/List of Courses.md",
       "view": "classic"
     },
@@ -526,12 +511,32 @@
     },
     {
       "kind": "node",
+      "path": "Home.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "00-Maps/University Physics 2.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
       "path": "00-Maps/University Physics 1.md",
       "view": "classic"
     },
     {
       "kind": "node",
       "path": "00-Maps/Kinematics.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "_Templates/Concept.md",
+      "view": "classic"
+    },
+    {
+      "kind": "node",
+      "path": "01-Concepts/Position - UP1.md",
       "view": "classic"
     }
   ],
@@ -588,7 +593,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "00-Maps/Kinematics.md",
+  "lastActivePath": "01-Concepts/Position - UP1.md",
   "pinnedNodes": [
     {
       "kind": "node",
