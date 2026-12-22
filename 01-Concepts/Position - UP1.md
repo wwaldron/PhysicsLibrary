@@ -22,12 +22,12 @@ linter-yaml-title-alias: Position
 
 ## Notation
 
-| Symbol    | Meaning                                        | SI unit      |
-| --------- | ---------------------------------------------- | ------------ |
-| $x$       | Where an object is on the $x$-axis.            | $\mathrm{m}$ |
-| $y$       | Where an object is on the $y$-axis.            | $\mathrm{m}$ |
-| $z$       | Where an object is on the $z$-axis.            | $\mathrm{m}$ |
-| $\vec{r}$ | Where an object in any $N$D coordinate system. | $\mathrm{m}$ |
+| Symbol[^1] | Meaning[^2]                                        | SI unit      |
+| ---------- | ---------------------------------------------- | ------------ |
+| $x$        | Where an object is on the $x$-axis.            | $\mathrm{m}$ |
+| $y$        | Where an object is on the $y$-axis.            | $\mathrm{m}$ |
+| $z$        | Where an object is on the $z$-axis.            | $\mathrm{m}$ |
+| $\vec{r}$  | Where an object in any $N$D coordinate system. | $\mathrm{m}$ |
 
 > [!info] Regime and validity
 > TODO: When does this hold? See (link a note in 03-Models-Regimes).
@@ -38,3 +38,6 @@ linter-yaml-title-alias: Position
 ## Navigation
 
 - Parent: [[Kinematics]]
+
+[^1]: These tables are generally **not** exhaustive.
+[^2]: This is the most *general* meaning. Always reference the problem statement or figure to determine the meaning associated with a symbol.
